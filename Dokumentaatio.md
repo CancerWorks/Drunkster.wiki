@@ -1,4 +1,5 @@
-# UML -kaavio
+# Luokkakaavio
 
 # Tietokantamalli
 
+# Yksikkötestit
