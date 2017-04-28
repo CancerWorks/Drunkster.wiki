@@ -22,6 +22,12 @@ Tietokantana käytettiin JAMKIN puolesta opiskelijoille tarjottua MySQL-tietokan
 
 # Luokkakaavio
 
+Toteutettiin vaatimusten mukaisesti parhaamme mukaan MVC-mallia. Drunkster-luokka on käytännössä main-metodin sisältävä joka potkaisee DrunksterUI-luokan käyntiin. DrunksterUI ja frameLisääDrinkki ovat suoraan JFramen extendaavia GUI-luokkia, jotka hoitavat yhdessä ListSelectionHandlerin kanssa MVC-mallin View-osuuden.
+
+Model-osuus on Aines - ja Drinkki-luokat. Tietokannasta kysellään dataa, joiden pohjalta rakennetaan ajon aikana Aines ja Drinkki oliot. Näiden olioiden ominaisuuksia käytetään View-komponenttien täyttämiseen ja kantaan kirjoittamiseen.
+
+Controller-osuuteen jää DB-luokka, joka hoitaa kaikki tietokantaan liittyvät toiminnot suoraan ja parsiin datasta Aines ja Drinkki-olioita, palauttaen nämä View-komponenteille.
+
 ![Luokkakaavio](https://github.com/CancerWorks/Drunkster/blob/master/Luokkakaavio.png)
 
 # Käyttötapauskaavio
