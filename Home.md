@@ -23,4 +23,4 @@ Tietokantana käytettiin JAMKIN puolesta opiskelijoille tarjottua MySQL-tietokan
 # Luokkakaavio
 
 
-
+![käyttötapauskaavio](https://github.com/CancerWorks/Drunkster/blob/master/drunkster_use_case.png)
