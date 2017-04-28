@@ -20,3 +20,7 @@ Tietokantana käytettiin JAMKIN puolesta opiskelijoille tarjottua MySQL-tietokan
 
 ![tietokantamalli](https://github.com/CancerWorks/Drunkster/blob/master/uusitietokantamalli.JPG) 
 
+# Luokkakaavio
+
+
+
