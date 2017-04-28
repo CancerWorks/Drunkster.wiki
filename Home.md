@@ -12,3 +12,4 @@ Drunkster on ohjelma, joka mahdollistaa erilaisten drinkkeihin tulevien aineiden
 
 # Käyttöliittymä
 
+https://github.com/CancerWorks/Drunkster/blob/master/Capture.JPG
