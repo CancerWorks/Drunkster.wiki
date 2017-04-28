@@ -7,6 +7,7 @@ Drunkster on ohjelma, joka mahdollistaa erilaisten drinkkeihin tulevien aineiden
 + MySQL tietokanta
 + JDBC-yhteys
 + MVC-malli
++ Datasidonnaiset-käyttöliittymäkomponentit
 + Yksikkötestit
 
 # Käyttöliittymä
